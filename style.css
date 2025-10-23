@@ -1,0 +1,97 @@
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEkz8huHr0tpocMdlGXhav1OxV-uetft66qA&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    background-color: rgb(27, 25, 25); /*цвет фона*/
+    height: 600px; /*высота*/
+    color: rgb(201, 245, 245); /*цвет текста*/
+    font-size: medium; /*размер текста*/
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_4vaDmsg2wDtFOm7ORMCg9nd7BR2OFnJG_A&s) ;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1{
+    text-align: center;
+    font-size: 80px;
+    color: aqua;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: crimson 2px 5px 5px;
+}
+h2{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
+
+main{
+    background-color: rgb(4, 207, 207); /*цвет фона*/
+    font-size: 20px;
+    height: 100%; /*высота*/
+    color: rgb(4, 4, 132); /*цвет текста*/
+    font-size: large; /*размер текста*/
+    display:flex;
+    justify-content: center;
+}
+
+footer{
+    background-color: rgb(78, 147, 9); /*цвет фона*/
+    height: 100%; /*высота*/
+    color: rgb(232, 184, 122); /*цвет текста*/
+    font-size: medium; /*размер текста*/
+    background: linear-gradient( to left, rgb(0, 213, 255), rgb(255, 0, 0)); 
+    display: flex;
+}
+
+
+.container{
+    width: 50%;
+    height: 100%;
+    background-color: brown;
+    padding-right: 100px;
+}
+.left{
+    width: 50%;
+    height: 1000px;
+    background-color: rgb(255, 0, 0);
+    float: left;
+}
+.right{
+    width: 50%;
+    height: 100%;
+    background-color: chartreuse;
+    float: right;
+}
+.block{
+    background: linear-gradient( to left, green, blue); 
+}
+
+.f_left{
+    width: 30%;
+    float: left;
+    text-align: center;
+    padding: 20px;
+}
+
+.f_left img{
+    padding-top: 20px;
+}
+
+.f_right{
+    width: 70%;
+    float: right;
+}
+
+.f_right img{
+    width: 100px;
+    padding-left: 20px;
+}
+
+.f_right ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,21 @@
+header{
+    background-color: rgb(89, 82, 189); /*цвет фона*/
+    height: 100;  /*высота*/
+    color: rgb(255, 255, 255); /*цвет текста*/
+    font-size: 40px; /*размер текста*/
+}
+
+
+main{
+    background-color: rgb(150, 189, 221); /*цвет фона*/
+    height: 200px;  /*высота*/
+    color: rgb(110, 77, 16); /*цвет текста*/
+    font-size: 30px;  /*размер текста*/
+}
+
+footer{
+    background-color: rgb(4, 19, 90); /*цвет фона*/
+    height: 200px;  /*высота*/
+    color: rgb(255, 255, 255); /*цвет текста*/
+    font-size: 30px;  /*размер текста*/
+}
